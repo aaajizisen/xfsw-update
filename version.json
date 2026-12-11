@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.11.05",
+  "version": "2026.12.11.06",
   "date": "2026-12-11",
-  "url": "https://aka.doubaocdn.com/s/e4z1dqFVfE,https://aka.doubaocdn.com/s/BcWSvJtplC",
-  "size": 686404,
-  "sha256": "60c9f6a570fc9c733a68fb8516fc62ed6344da9c17c0ccfe59a7484d4d32f5d7",
+  "url": "https://aka.doubaocdn.com/s/CptdCAdbaS,https://aka.doubaocdn.com/s/eC47jwiEkc",
+  "size": 693691,
+  "sha256": "ccc9c9c5377ba5116f3ce9fd8075dfc371c38ea661de52f104ec1db1a2ca7b6a",
   "force": false,
-  "note": "新增工程资料窗格：PDF 图纸对照，边看图边画三维；下线5个旧按钮",
+  "note": "工程资料窗格大改：PDF/图片/CAD 全部在右侧栏内嵌多标签打开，支持拖拽导入，CAD 可直接测距；新增一键识别出表格",
   "items": [
-    "新增右侧窗口栏「工程资料」窗格：导入 PDF 出图，边看图纸边画三维，不用来回切窗口",
-    "PDF 支持多选导入、按当前模型自动关联；列表一键打开，也可以开独立窗口摆在旁边对照",
-    "勾选「自动切换合并 PDF」后：打开哪个模型就自动调出它的图纸，多张自动合成一份连续看",
-    "内嵌 WebView2 渲染 PDF，丝滑缩放；没有 WebView2 运行时自动退回系统默认程序打开，绝不卡 SW",
-    "按需求下线 Ribbon 上的 折弯系数管理 / 属性批量管理 / 辅助工具 / BOM材料明细表 / 工程图标注与导出 五个旧按钮（命令保留，随时可恢复）"
+    "PDF / 图片 / CAD 全部在右侧栏内嵌多标签打开，不再弹独立窗口",
+    "整个窗格支持拖拽：PDF、图片（png/jpg/bmp/gif）、DWG、DXF 直接拖进去就开新标签",
+    "CAD 图纸内嵌打开并可直接测量：滚轮缩放、拖动平移，测距自动吸附端点，读数 mm",
+    "DWG 不用另存：AutoCAD 内核后台静默转 DXF（带缓存），打开即可测量；DXF 中文显示修复",
+    "新增「识别出表」：一键识别当前 PDF/图片图纸的材料/材质/数量/配件，自动生成 xlsx 表格",
+    "「最近 ▾」下拉列出所有打开过的图纸记录，一键重开"
   ]
 }
