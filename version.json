@@ -1,15 +1,16 @@
 {
-  "version": "2026.12.12.09",
+  "version": "2026.12.12.10",
   "date": "2026-12-12",
-  "url": "https://aka.doubaocdn.com/s/Jeb3KwpC1U,https://aka.doubaocdn.com/s/p2l2WWuiH9",
-  "size": 698984,
-  "sha256": "6C8CBAB5BAC46235BA6F9922D4E2C59AEBD576558EA1C5253C66DC3FE10DD275",
+  "url": "https://aka.doubaocdn.com/s/KzxekVnMfn,https://aka.doubaocdn.com/s/Gbw8Wn0nBi",
+  "size": 707693,
+  "sha256": "3ADAE83465DB3DF07D9A35BC0202DD9D0212D13458AE0B4D9FF77498110CF6F8",
   "force": false,
-  "note": "回归修正：托管引擎预热恢复为启动即做，保证超级展开/排版算料点击秒开；卡顿修复（浮标/留言轮询）保持不变",
+  "note": "工程资料窗格 CAD 三项修复：CAD 显示不全（新增 SPLINE/SOLID/ELLIPSE 解析与块 INSERT/DIMENSION 递归展开）、文件拖入窗格打开（子控件递归挂拖拽）、新增测距按钮 UI 入口",
   "items": [
-    "托管引擎预热立即启动（线程最低优先级），超级展开/排版算料首次点击秒开",
-    "仅 2.4GB 工作台 python 引擎保留空闲+内存门控（≥5GB 才自动预热）",
-    "保留 v08 全部卡顿修复：浮标不再 250ms 置顶重排、留言轮询移出 UI 线程",
-    "版本号升级至 2026.12.12.09"
+    "DxfReader 重构：SPLINE 有理 B 样条 deBoor 采样、SOLID 填充、ELLIPSE、MTEXT 分段合并、TEXT 对齐点",
+    "INSERT/DIMENSION 块引用按插入点/缩放/旋转递归展开（嵌套块支持）",
+    "拖拽修复：窗格全部子控件递归 AllowDrop，动态视图同样可接收拖入",
+    "新增「测距」按钮：CAD 两点测距 UI 入口，切换显示状态，非 CAD 页自动禁用",
+    "版本号升级至 2026.12.12.10"
   ]
 }
