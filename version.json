@@ -1,17 +1,15 @@
 {
-  "version": "2026.12.11.06",
-  "date": "2026-12-11",
-  "url": "https://aka.doubaocdn.com/s/CptdCAdbaS,https://aka.doubaocdn.com/s/eC47jwiEkc",
-  "size": 693691,
-  "sha256": "ccc9c9c5377ba5116f3ce9fd8075dfc371c38ea661de52f104ec1db1a2ca7b6a",
+  "version": "2026.12.12.07",
+  "date": "2026-12-12",
+  "url": "https://aka.doubaocdn.com/s/fVFEGy0Lpi,https://aka.doubaocdn.com/s/1PYyBu8uyK",
+  "size": 697223,
+  "sha256": "E78A83B6762885C969D598D28C448F4EDE4C96C976565E878A0DFE861812CB94",
   "force": false,
-  "note": "工程资料窗格大改：PDF/图片/CAD 全部在右侧栏内嵌多标签打开，支持拖拽导入，CAD 可直接测距；新增一键识别出表格",
+  "note": "钣金智能工作台云端按需下载：客户安装包不再内置 2.4GB 引擎，点「钣金工作台」自动提示下载，后台静默安装",
   "items": [
-    "PDF / 图片 / CAD 全部在右侧栏内嵌多标签打开，不再弹独立窗口",
-    "整个窗格支持拖拽：PDF、图片（png/jpg/bmp/gif）、DWG、DXF 直接拖进去就开新标签",
-    "CAD 图纸内嵌打开并可直接测量：滚轮缩放、拖动平移，测距自动吸附端点，读数 mm",
-    "DWG 不用另存：AutoCAD 内核后台静默转 DXF（带缓存），打开即可测量；DXF 中文显示修复",
-    "新增「识别出表」：一键识别当前 PDF/图片图纸的材料/材质/数量/配件，自动生成 xlsx 表格",
-    "「最近 ▾」下拉列出所有打开过的图纸记录，一键重开"
+    "钣金智能工作台改为云端按需下载：首次点击自动提示，同意后后台下载分卷（约800MB，断点续传+完整性校验）",
+    "下载完成后自动解压安装，无需重新运行安装包；下载期间不影响 SolidWorks 使用",
+    "引擎清单三线路自动兜底（gh-proxy / ghproxy / raw），分卷双镜像，装一半断网重试不重复下载",
+    "版本号升级至 2026.12.12.07"
   ]
 }
