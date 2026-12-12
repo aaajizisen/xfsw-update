@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.12.10",
+  "version": "2026.12.12.11",
   "date": "2026-12-12",
-  "url": "https://aka.doubaocdn.com/s/KzxekVnMfn,https://aka.doubaocdn.com/s/Gbw8Wn0nBi",
-  "size": 707693,
-  "sha256": "3ADAE83465DB3DF07D9A35BC0202DD9D0212D13458AE0B4D9FF77498110CF6F8",
+  "url": "https://aka.doubaocdn.com/s/sqiAhDVAiu,https://aka.doubaocdn.com/s/ISKuI2DP9U",
+  "size": 708742,
+  "sha256": "D6AED59CA5CE9F752AC95FA383691A0B4D6FF549D861782A77263C67866A4C78",
   "force": false,
-  "note": "工程资料窗格 CAD 三项修复：CAD 显示不全（新增 SPLINE/SOLID/ELLIPSE 解析与块 INSERT/DIMENSION 递归展开）、文件拖入窗格打开（子控件递归挂拖拽）、新增测距按钮 UI 入口",
+  "note": "工程资料 CAD 测量升级为 CAD 式万能测量：边线到边线（垂足吸附）、孔边/圆边吸附、自动水平/垂直对齐（外协尺寸），读数 L/ΔX/ΔY",
   "items": [
-    "DxfReader 重构：SPLINE 有理 B 样条 deBoor 采样、SOLID 填充、ELLIPSE、MTEXT 分段合并、TEXT 对齐点",
-    "INSERT/DIMENSION 块引用按插入点/缩放/旋转递归展开（嵌套块支持）",
-    "拖拽修复：窗格全部子控件递归 AllowDrop，动态视图同样可接收拖入",
-    "新增「测距」按钮：CAD 两点测距 UI 入口，切换显示状态，非 CAD 页自动禁用",
-    "版本号升级至 2026.12.12.10"
+    "三级吸附：端点/圆心/顶点 → 线段垂足（边到边测量）→ 圆边/弧边（孔边、孔距测量）",
+    "自动正交对齐：两点接近水平自动锁 Y（ΔY=0），接近垂直自动锁 X（ΔX=0），外协尺寸直接对齐",
+    "读数升级：测距 L + ΔX + ΔY 三项，悬停实时预览跟随鼠标",
+    "提示文案更新：吸附端点/边线/圆边，自动对齐",
+    "版本号升级至 2026.12.12.11"
   ]
 }
