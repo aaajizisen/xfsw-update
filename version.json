@@ -1,16 +1,15 @@
 {
-  "version": "2026.12.12.08",
+  "version": "2026.12.12.09",
   "date": "2026-12-12",
-  "url": "https://aka.doubaocdn.com/s/EmWiWBJYUU,https://aka.doubaocdn.com/s/lviFjVCU0T",
-  "size": 699171,
-  "sha256": "C7B9FBE332551F65DD82CDDFAEEC4F391F3A7E470533E08A2ED9E69450DB0D5E",
+  "url": "https://aka.doubaocdn.com/s/Jeb3KwpC1U,https://aka.doubaocdn.com/s/p2l2WWuiH9",
+  "size": 698984,
+  "sha256": "6C8CBAB5BAC46235BA6F9922D4E2C59AEBD576558EA1C5253C66DC3FE10DD275",
   "force": false,
-  "note": "卡顿修复：取消启动即预热工作台引擎、浮标不再每 250ms 置顶重排、留言轮询移出 UI 线程",
+  "note": "回归修正：托管引擎预热恢复为启动即做，保证超级展开/排版算料点击秒开；卡顿修复（浮标/留言轮询）保持不变",
   "items": [
-    "SolidWorks 2026 严重卡顿修复：不再一进 SW 就预热 2.4GB 工作台 python 引擎（这是启动后长期发涩的主因）",
-    "表面积浮标改为仅在状态变化时置顶/显示，取消每 250ms 的 TOPMOST 重排风暴（不再压在 GPU 视口上掉帧）",
-    "云端留言轮询从 UI 线程移到后台线程，网络慢时不再把 SolidWorks 主线程堵住",
-    "托管引擎预热改为「启动 90 秒后 + 用户 40 秒未操作 + 内存充足」才做，线程优先级降为最低，不抢 SW 的 CPU",
-    "版本号升级至 2026.12.12.08"
+    "托管引擎预热立即启动（线程最低优先级），超级展开/排版算料首次点击秒开",
+    "仅 2.4GB 工作台 python 引擎保留空闲+内存门控（≥5GB 才自动预热）",
+    "保留 v08 全部卡顿修复：浮标不再 250ms 置顶重排、留言轮询移出 UI 线程",
+    "版本号升级至 2026.12.12.09"
   ]
 }
