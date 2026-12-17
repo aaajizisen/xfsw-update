@@ -1,9 +1,9 @@
 {
   "version": "2026.12.16.15",
   "date": "2026-12-17",
-  "url": "https://aka.doubaocdn.com/s/r6vMAO5tVs",
-  "size": 6419181,
-  "sha256": "AF91E1EBFDE58D9CEF60073C84A76D1299097F54921D2C8C247870807EEE1DB2",
+  "url": "https://aka.doubaocdn.com/s/AwOo30bCXZ",
+  "size": 6419140,
+  "sha256": "9F2C9782FDDCB2D68758E870EFFAC3FE66DA5349BB1B4AE2D9C029B908DC1373",
   "force": false,
   "note": "本次修两处关键问题：备用云端登录后主窗口关不掉，以及装配体转换后零件名称与原图对不上。装配体打开后零件全部固定、名称与位置和原图逐位一致，可直接用于后续加工生产。",
   "items": [
