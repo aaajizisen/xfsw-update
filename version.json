@@ -1,18 +1,19 @@
 {
-  "version": "2026.12.18.18",
+  "version": "2026.12.18.19",
   "date": "2026-12-18",
-  "url": "https://aka.doubaocdn.com/s/mSOyIHwl3z",
-  "size": 6428301,
-  "sha256": "7159271FCB4903BB4DDA804D85C3AE4A5D2F3502C2F20C0C86CF917A0CE67F5B",
+  "url": "https://aka.doubaocdn.com/s/AGW7NLF1Du",
+  "size": 6428584,
+  "sha256": "FB425F708F5002E78B615C488B097A0CFE7E46D90AD23AD6B47037091D96A484",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/JEtfm1nMk7",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.18.18.exe",
-  "installerSize": 100924241,
-  "installerSha256": "5C410A8F86397329FF9E45F4FBC405C66669D9F65F027F9D65352D77EBABB832",
+  "installerUrl": "https://aka.doubaocdn.com/s/E7Y8s8X5mF",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.18.19.exe",
+  "installerSize": 100924434,
+  "installerSha256": "C692DB458B2C4AAC06AB638896248BC55981039C334C9E13D4530FBAA8781C8C",
   "note": "检查更新窗口现在可以二选一：点【立即升级】在线自动升级，或点左下角【下载安装包（手动安装）】下载完整安装程序，双击手动覆盖安装。",
   "items": [
     "检查更新窗口：左下角新增「下载安装包（手动安装）」链接，点开即可下载完整安装程序，双击按提示安装即可覆盖到原安装目录（新电脑默认装到 D 盘）",
     "检查更新窗口：旁边带「复制链接」，可把下载地址粘贴到浏览器或发给别人；安装说明写明在线升级与手动安装两种方式",
-    "版本号升级至 2026.12.18.18"
+    "检查更新：优化更新源选择，优先采用实时更新源，避免个别缓存节点返回旧清单导致误报「已是最新」或迟迟看不到新版",
+    "版本号升级至 2026.12.18.19"
   ]
 }
