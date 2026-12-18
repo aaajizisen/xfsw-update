@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "url": "https://aka.doubaocdn.com/s/6P3vyIf240",
   "size": 6427127,
-  "sha256": "F7381FA1ECFB3DEA38CDCEC676D8009FA08B847AD6781F24801E10A6D7E68ED8",
+  "sha256": "F7381FA1ECFB3DEA38CDCEC676D8009FA08B847AD6781F24801E10A6D7E68ED9",
   "force": false,
   "note": "本次为安装与存放整理：插件运行文件与日志统一放在插件自己的安装目录，不再往 C 盘写残留；全新一键安装包双击即可安装解压，默认装到 D 盘、可自选目录，自带一键卸载。",
   "items": [
