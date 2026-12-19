@@ -1,18 +1,17 @@
 {
-  "version": "2026.12.19.20",
+  "version": "2026.12.19.21",
   "date": "2026-12-19",
-  "url": "https://aka.doubaocdn.com/s/giTaLPjpCo",
-  "size": 6429184,
-  "sha256": "B0B3C4CF4E2B9D4CF4BD1BA2313C6BA341D8BCFFBEE3E1B2611D398C03D5CB73",
+  "url": "https://aka.doubaocdn.com/s/H5Zzc8rD29",
+  "size": 6429430,
+  "sha256": "18B4BF678333504B48775996E78870EB250730E696F00B556D99BEAF1FD24394",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/iECeIWM7tV",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.19.20.exe",
-  "installerSize": 100842199,
-  "installerSha256": "5752B9B25645032B8ACDDF229AED35240FDC80CB5C8B58E07EA82FA7948679F5",
-  "note": "属性水印的固定小锁已经移到左上角折叠小三角旁边，展开、收起都并排对齐；右侧空白区不再挡住模型点选。",
+  "installerUrl": "https://aka.doubaocdn.com/s/5idxrsPygq",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.19.21.exe",
+  "installerSize": 100842449,
+  "installerSha256": "D38FA1FC3F3FCF588B670C8EB6AA2E2BAA47711F2CC66C29BE9DC5A889AC0247",
+  "note": "修复在检查更新窗口点「复制链接」后马上关闭窗口时可能弹出异常提示的问题。",
   "items": [
-    "属性水印：固定小锁移到左上角小三角旁边，展开和收起时都与小三角并排对齐，一眼就能找到",
-    "属性水印：右侧空白区域不再挡住模型点选，点选模型更顺手",
-    "版本号升级至 2026.12.19.20"
+    "检查更新：修复在更新窗口点「复制链接」后马上关闭窗口时可能弹出异常提示的问题",
+    "版本号升级至 2026.12.19.21"
   ]
 }
