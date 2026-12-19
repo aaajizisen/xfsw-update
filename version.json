@@ -1,19 +1,18 @@
 {
-  "version": "2026.12.18.19",
-  "date": "2026-12-18",
-  "url": "https://aka.doubaocdn.com/s/AGW7NLF1Du",
-  "size": 6428584,
-  "sha256": "FB425F708F5002E78B615C488B097A0CFE7E46D90AD23AD6B47037091D96A484",
+  "version": "2026.12.19.20",
+  "date": "2026-12-19",
+  "url": "https://aka.doubaocdn.com/s/giTaLPjpCo",
+  "size": 6429184,
+  "sha256": "B0B3C4CF4E2B9D4CF4BD1BA2313C6BA341D8BCFFBEE3E1B2611D398C03D5CB73",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/E7Y8s8X5mF",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.18.19.exe",
-  "installerSize": 100924434,
-  "installerSha256": "C692DB458B2C4AAC06AB638896248BC55981039C334C9E13D4530FBAA8781C8C",
-  "note": "检查更新窗口现在可以二选一：点【立即升级】在线自动升级，或点左下角【下载安装包（手动安装）】下载完整安装程序，双击手动覆盖安装。",
+  "installerUrl": "https://aka.doubaocdn.com/s/iECeIWM7tV",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.19.20.exe",
+  "installerSize": 100842199,
+  "installerSha256": "5752B9B25645032B8ACDDF229AED35240FDC80CB5C8B58E07EA82FA7948679F5",
+  "note": "属性水印的固定小锁已经移到左上角折叠小三角旁边，展开、收起都并排对齐；右侧空白区不再挡住模型点选。",
   "items": [
-    "检查更新窗口：左下角新增「下载安装包（手动安装）」链接，点开即可下载完整安装程序，双击按提示安装即可覆盖到原安装目录（新电脑默认装到 D 盘）",
-    "检查更新窗口：旁边带「复制链接」，可把下载地址粘贴到浏览器或发给别人；安装说明写明在线升级与手动安装两种方式",
-    "检查更新：优化更新源选择，优先采用实时更新源，避免个别缓存节点返回旧清单导致误报「已是最新」或迟迟看不到新版",
-    "版本号升级至 2026.12.18.19"
+    "属性水印：固定小锁移到左上角小三角旁边，展开和收起时都与小三角并排对齐，一眼就能找到",
+    "属性水印：右侧空白区域不再挡住模型点选，点选模型更顺手",
+    "版本号升级至 2026.12.19.20"
   ]
 }
