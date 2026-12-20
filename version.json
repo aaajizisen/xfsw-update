@@ -1,20 +1,19 @@
 {
-  "version": "2026.12.20.25",
+  "version": "2026.12.20.26",
   "date": "2026-12-20",
-  "url": "https://aka.doubaocdn.com/s/7JhHM9y7JJ",
-  "size": 6457659,
-  "sha256": "92063EE38EADA5ECDFF118A19AB395AC327171F5D043D2F24DA1DB63226E5186",
+  "url": "https://aka.doubaocdn.com/s/Djzx3afwP3",
+  "size": 6460219,
+  "sha256": "B6CCB9E5B43FCF81352BB0B3540150AE8A3B48181D5DE2657A2DFE5BC249BFFB",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/DWlJQoNu4a",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.25.exe",
-  "installerSize": 100893793,
-  "installerSha256": "D5A79CE84D2890EB1301D88FDE4ACDEBC2AFDABC4EBA8616B57AD4E2A3F05262",
-  "note": "「超级展开」界面全新升级：更专业的工作台布局与分组导航，原有全部功能完整保留；打开更快、操作更稳定，并修复偶发闪现旧界面的问题。",
+  "installerUrl": "https://aka.doubaocdn.com/s/ovmSU9JioV",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.26.exe",
+  "installerSize": 100895636,
+  "installerSha256": "521F78F1175D625BEC1AB81DBA3A3757EABE7BCC4C3D3DA15ACB9440D4BFE443",
+  "note": "修复退出 SolidWorks 后偶发后台进程残留、再次启动卡在启动画面的问题；彻底消除「超级展开」偶发闪现旧页面的问题。",
   "items": [
-    "「超级展开」界面焕新升级：更专业、更清晰的整窗布局与分组导航，原有全部功能与参数都保留",
-    "「超级展开」优化打开速度，点击后快速显示；关闭后再次打开也保持流畅",
-    "修复「超级展开」偶发闪现旧界面的问题，操作过程更稳定",
-    "「快速展开图」与「超级展开」衔接优化，导出后再次打开设置依然顺畅",
-    "版本号升级至 2026.12.20.25"
+    "修复偶发退出 SolidWorks 后后台进程残留，导致再次启动卡在启动画面的问题",
+    "优化退出清理流程：关闭 SolidWorks 时自动释放「超级展开」后台资源，下次启动更稳定顺畅",
+    "彻底消除「超级展开」加载时偶发闪现旧页面的问题，打开即进入新版工作台界面",
+    "版本号升级至 2026.12.20.26"
   ]
 }
