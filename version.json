@@ -1,17 +1,18 @@
 {
-  "version": "2026.12.20.22",
+  "version": "2026.12.20.23",
   "date": "2026-12-20",
-  "url": "https://aka.doubaocdn.com/s/Lib5yRkzPf",
-  "size": 6436616,
-  "sha256": "CE090987D1608467A8B0BD7B39E3E52FFA3697B60E8EE14E6CBA2734794E6E3D",
+  "url": "https://aka.doubaocdn.com/s/TN8zARSv7K",
+  "size": 6436598,
+  "sha256": "6A1CBC14587DFD08EDB892055A694B76F8CB99BBB12BE52FBDFDF23830E9146A",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/A535k66wio",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.22.exe",
-  "installerSize": 100872395,
-  "installerSha256": "19D58549B6ABA1E5DECF7A30D6352AC745AE7496B139B2AD35C25015A3049783",
-  "note": "新增「快速展开图」：按上次「超级展开」保存的参数，点一下就直接导出钣金 CAD 图纸，不用再打开窗口手动点导出。",
+  "installerUrl": "https://aka.doubaocdn.com/s/AXijwx9iRo",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.23.exe",
+  "installerSize": 100872455,
+  "installerSha256": "F24E972540A6E63BD25E489751DA8505EDEC9C6AE06D941A5CFEEEF1132A32F0",
+  "note": "「快速展开图」已可用：点一下直接按上次「超级展开」保存的参数导出钣金 CAD，零件和装配体都支持。",
   "items": [
     "新增「快速展开图」按钮：按上次「超级展开」保存的参数，一键直接导出钣金 CAD 图纸，不用再打开超级展开窗口手动点导出",
-    "版本号升级至 2026.12.20.22"
+    "修复「快速展开图」点击后卡在准备引擎的问题，零件和装配体都能正常一键直接导出 CAD",
+    "版本号升级至 2026.12.20.23"
   ]
 }
