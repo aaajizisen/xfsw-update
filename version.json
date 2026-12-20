@@ -1,17 +1,20 @@
 {
-  "version": "2026.12.20.24",
+  "version": "2026.12.20.25",
   "date": "2026-12-20",
-  "url": "https://aka.doubaocdn.com/s/zdsYIqh5nk",
-  "size": 6438579,
-  "sha256": "F0B4901DC8655CBA760B5097C0E9924A381E80F52846502E9147A11F2933E43C",
+  "url": "https://aka.doubaocdn.com/s/7JhHM9y7JJ",
+  "size": 6457659,
+  "sha256": "92063EE38EADA5ECDFF118A19AB395AC327171F5D043D2F24DA1DB63226E5186",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/eaYCgRiG8l",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.24.exe",
-  "installerSize": 100874010,
-  "installerSha256": "48E6847535DD7FF9E8C28DC858DB0AAB5A63F8F843440EEEEAF7447F99326CE0",
-  "note": "「快速展开图」体验已优化：点击后直接按上次「超级展开」保存的参数完成钣金 CAD 导出，不再弹出提示窗，也不会闪现设置窗口。",
+  "installerUrl": "https://aka.doubaocdn.com/s/DWlJQoNu4a",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.25.exe",
+  "installerSize": 100893793,
+  "installerSha256": "D5A79CE84D2890EB1301D88FDE4ACDEBC2AFDABC4EBA8616B57AD4E2A3F05262",
+  "note": "「超级展开」界面全新升级：更专业的工作台布局与分组导航，原有全部功能完整保留；打开更快、操作更稳定，并修复偶发闪现旧界面的问题。",
   "items": [
-    "优化「快速展开图」点击体验：点击后不再弹出进度提示窗，也不闪现「超级展开」窗口，后台直接完成导出并提示结果",
-    "版本号升级至 2026.12.20.24"
+    "「超级展开」界面焕新升级：更专业、更清晰的整窗布局与分组导航，原有全部功能与参数都保留",
+    "「超级展开」优化打开速度，点击后快速显示；关闭后再次打开也保持流畅",
+    "修复「超级展开」偶发闪现旧界面的问题，操作过程更稳定",
+    "「快速展开图」与「超级展开」衔接优化，导出后再次打开设置依然顺畅",
+    "版本号升级至 2026.12.20.25"
   ]
 }
