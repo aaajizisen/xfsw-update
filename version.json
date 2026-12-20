@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.19.21",
-  "date": "2026-12-19",
-  "url": "https://aka.doubaocdn.com/s/H5Zzc8rD29",
-  "size": 6429430,
-  "sha256": "18B4BF678333504B48775996E78870EB250730E696F00B556D99BEAF1FD24394",
+  "version": "2026.12.20.22",
+  "date": "2026-12-20",
+  "url": "https://aka.doubaocdn.com/s/Lib5yRkzPf",
+  "size": 6436616,
+  "sha256": "CE090987D1608467A8B0BD7B39E3E52FFA3697B60E8EE14E6CBA2734794E6E3D",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/5idxrsPygq",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.19.21.exe",
-  "installerSize": 100842449,
-  "installerSha256": "D38FA1FC3F3FCF588B670C8EB6AA2E2BAA47711F2CC66C29BE9DC5A889AC0247",
-  "note": "修复在检查更新窗口点「复制链接」后马上关闭窗口时可能弹出异常提示的问题。",
+  "installerUrl": "https://aka.doubaocdn.com/s/A535k66wio",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.20.22.exe",
+  "installerSize": 100872395,
+  "installerSha256": "19D58549B6ABA1E5DECF7A30D6352AC745AE7496B139B2AD35C25015A3049783",
+  "note": "新增「快速展开图」：按上次「超级展开」保存的参数，点一下就直接导出钣金 CAD 图纸，不用再打开窗口手动点导出。",
   "items": [
-    "检查更新：修复在更新窗口点「复制链接」后马上关闭窗口时可能弹出异常提示的问题",
-    "版本号升级至 2026.12.19.21"
+    "新增「快速展开图」按钮：按上次「超级展开」保存的参数，一键直接导出钣金 CAD 图纸，不用再打开超级展开窗口手动点导出",
+    "版本号升级至 2026.12.20.22"
   ]
 }
