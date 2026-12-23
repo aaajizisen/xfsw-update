@@ -13,15 +13,19 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Download installer from CDN
+      - name: Fetch installer archive
         run: |
+          set -e
           mkdir -p dist
-          curl -L --fail --retry 3 -A 'Mozilla/5.0' -o 'dist/XiaoFengSW_Setup_v2026.12.20.26.exe' 'https://aka.doubaocdn.com/s/ovmSU9JioV'
+          curl -L --fail --retry 3 -o dist/xfsw_setup.zip 'https://litter.catbox.moe/bydmbi.zip'
+          unzip -o dist/xfsw_setup.zip -d dist
+          mv dist/xfsw_setup.exe 'dist/XiaoFengSW_Setup_v2026.12.20.26.exe'
           ls -l dist
           sha256sum dist/*.exe
       - name: Publish release asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -e
           gh release view v2026.12.20.26 >/dev/null 2>&1 || gh release create v2026.12.20.26 --title 'XiaoFengSW v2026.12.20.26' --notes 'Installer package'
           gh release upload v2026.12.20.26 'dist/XiaoFengSW_Setup_v2026.12.20.26.exe' --clobber
