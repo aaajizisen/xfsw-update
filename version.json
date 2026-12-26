@@ -5,10 +5,10 @@
   "size": 6625125,
   "sha256": "9F1BC6F67344F9E8A953D68A52AFC56F93AA2CC063C09405B26E3913B0DD8041",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/ZURJnCFE0Z",
+  "installerUrl": "https://aka.doubaocdn.com/s/am3S2XfDWm",
   "installerName": "晓峰SW钣金插件安装包_v2026.12.26.28.exe",
-  "installerSize": 101059771,
-  "installerSha256": "1842F0B9137ABC1C50DF68DC9F5480289B15269BCDF8C0ADDFD972BC019B66CB",
+  "installerSize": 101059772,
+  "installerSha256": "B024FEE8DC87A392C14E80F468CDDE67CC7F52AF48EEB89CE91E12362530B560",
   "note": "修复在 SolidWorks 中关闭插件后重新勾选加载，「超级展开图」一直提示正在初始化、无法打开的问题。",
   "items": [
     "修复在 SolidWorks 中关闭插件后重新勾选加载，「超级展开图」一直提示正在初始化、无法打开的问题",
