@@ -1,21 +1,18 @@
 {
-  "version": "2026.12.26.27",
+  "version": "2026.12.26.28",
   "date": "2026-12-26",
-  "url": "https://aka.doubaocdn.com/s/QTX1pMVzMy",
-  "size": 6624765,
-  "sha256": "E0862E3B3869FEB939BAA954ABCB48B6D148385D81A4BBCB90D816743EACAB2B",
+  "url": "https://aka.doubaocdn.com/s/hZXffFoKJV",
+  "size": 6625125,
+  "sha256": "9F1BC6F67344F9E8A953D68A52AFC56F93AA2CC063C09405B26E3913B0DD8041",
   "force": false,
-  "installerUrl": "https://aka.doubaocdn.com/s/KaEgOaxu6A",
-  "installerName": "晓峰SW钣金插件安装包_v2026.12.26.27.exe",
-  "installerSize": 101059296,
-  "installerSha256": "903A8473E965B89B8F563025D4AEB1BE0B12EBC9D2F4073C0DBBF69922213D7A",
-  "note": "新增「快捷键 → 云端备份」：支持注册登录独立云端账号，加密上传、下载恢复快捷键与各类设置；云端备份窗口界面升级。",
+  "installerUrl": "https://aka.doubaocdn.com/s/ZURJnCFE0Z",
+  "installerName": "晓峰SW钣金插件安装包_v2026.12.26.28.exe",
+  "installerSize": 101059771,
+  "installerSha256": "1842F0B9137ABC1C50DF68DC9F5480289B15269BCDF8C0ADDFD972BC019B66CB",
+  "note": "修复在 SolidWorks 中关闭插件后重新勾选加载，「超级展开图」一直提示正在初始化、无法打开的问题。",
   "items": [
-    "新增「快捷键 → 云端备份」：注册登录独立云端账号，一键加密上传、下载恢复快捷键与各类设置",
-    "快捷键备份支持全范围（本软件 / SolidWorks 命令 / 已安装的其他插件）与跨 SolidWorks 版本自动匹配",
-    "支持备份本软件设置（属性水印 / 排版展开 / 超级展开 / 折弯 / 质检 / 二维码等）与 SolidWorks 设置",
-    "支持自动扫描本机已安装的其他插件，下拉选择后备份、恢复其参数、模板、用户偏好与注册表设置",
-    "云端备份窗口升级为更大更清晰的高对比布局，修复按钮和文字在禁用状态、高缩放下显示不清的问题",
-    "版本号升级至 2026.12.26.27"
+    "修复在 SolidWorks 中关闭插件后重新勾选加载，「超级展开图」一直提示正在初始化、无法打开的问题",
+    "重新加载插件后自动恢复并预热超级展开界面，第一次点击即可正常打开",
+    "版本号升级至 2026.12.26.28"
   ]
 }
